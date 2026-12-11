@@ -1,0 +1,9 @@
+# Allow tempoxyz/tempo CI to fetch this crate as a cargo git dependency.
+subject_pattern:
+  - repo:tempoxyz@211589300/tempo@994992847:ref:refs/heads/.+
+  - repo:tempoxyz@211589300/tempo@994992847:ref:refs/tags/.+
+  - repo:tempoxyz@211589300/tempo@994992847:pull_request
+  - repo:tempoxyz@211589300/tempo@994992847:environment:(add-hardfork|release|release-pr)
+permissions:
+  contents: read
+max_ttl: 1h
